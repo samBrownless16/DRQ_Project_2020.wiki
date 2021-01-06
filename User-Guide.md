@@ -1,1 +1,3 @@
-Welcome to the DRQ_Project_2020 wiki!
+Site is Launched by running 'node server.js' by default this will run on port 4000.
+
+Site can be easily navigated using the Navigation bar at the top. 'Home' is just a simple page with images and text. 'All Titles' will display all the information from the online database (mongoDB). Edit and Delete buttons are clicked to edit/delete documents. 'Add Title' can be used to enter your on document which will be saved to the database.
